@@ -1,5 +1,3 @@
-# Installation
-
 Download the file `winter.py` to the same directory as your program. Inside your program, write
 ```python
 from winter import *
