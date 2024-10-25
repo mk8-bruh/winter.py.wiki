@@ -1,3 +1,7 @@
+# About
+_**win**_(dows) _**ter**_(minal) <br>
+a proof-of-concept library enhancing the capabilities of the Windows terminal
+
 # Installation
 
 Download the file `winter.py` to the same directory as your program. Inside your program, write
@@ -33,3 +37,9 @@ class HelloWorld(ProgramState):
 
 program.Start(HelloWorld())
 ```
+
+# Demos
+
+## [ATM demo](https://github.com/mk8-bruh/winter.py/blob/main/atm-demo.py)
+
+A simple interface mimicking an ATM that can deposit, withdraw and send money between multiple accounts. Use arrow keys to navigate the interface, `enter` to submit/proceed, `ctrl+z` to go back and `escape` to exit.
