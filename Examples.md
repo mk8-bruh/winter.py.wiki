@@ -1,5 +1,7 @@
 # Hello World
 
+a simple window printing text and showing keypresses
+
 ```python
 from winter import *
 
