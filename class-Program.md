@@ -17,47 +17,47 @@ program = Program(width, height, name = None, killKey = "escape")
 
 ## Window
 
-## width
+### width
 ```python
 program.width: int
 ```
 the width of the contents of the "window" (excluding the frame)
 
-## height
+### height
 ```python
 program.height: int
 ```
 the height of the contents of the "window" (excluding the frame)
 
-## name
+### name
 ```python
 program.name: string|None
 ```
 the title of the "window", displayed top-center
 
-## killKey
+### killKey
 ```python
 program.killKey: string|None
 ```
 the keypress to exit the program
 
-# Internal
+## Internal
 
 These are used internally or for debugging. **Do not overwrite these values manually**.
 
-## currentState
+### currentState
 ```python
 program.currentState: ProgramState
 ```
 the currently active `ProgramState` instance
 
-## exit
+### exit
 ```python
 program.exit: bool
 ```
 whether the program shout exit upon finishing the next update
 
-## deltaTime
+### deltaTime
 ```python
 program.deltaTime: float
 ```
