@@ -1,6 +1,4 @@
-# Input class
-
-## Available key-codes
+# Available key-codes
 
 The module supports all keyboard letters, capital letters (passed as `A`, not `shift+a`), numbers (doesn't differentiate between alpha and numpad) and special characters, along with the following special keys/combinations:
 | keyboard key | name |
@@ -24,6 +22,8 @@ The module supports all keyboard letters, capital letters (passed as `A`, not `s
 | control-a - control-z\* | `ctrl+a` - `ctrl+z` |
 
 \**control-i, control-j and control-m are not available due to representing tab, enter and newline*
+
+# Checking functions
 
 ## HasKeypress
 ```python
