@@ -35,5 +35,7 @@ checks if there has been a keypress which was not yet processed
 ```python
 key = Input.GetKeypress()
 ```
-returns the next keypress in the buffer (**WARNING** - this is a blocking call; if used without checking `Input.HasKeypress`, the program will stop and wait until the user presses a key)
+returns the next keypress in the buffer 
 * `key`: the name of the key that was pressed
+
+> **WARNING** - this is a blocking call; if used without checking `Input.HasKeypress`, the program will stop and wait until the user presses a key
